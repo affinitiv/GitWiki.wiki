@@ -1,7 +1,8 @@
-###Describing the problem
-		a.       Regurgitating that we understood the project
-                                                                           i.      Key areas, significant challenges
-                                                                         ii.      Identify MVP and prioritize stories
+# Describing the Solution
+
+## Regurgitating that we understood the project
+    *  Key areas, significant challenges
+    *  Identify MVP and prioritize stories
 	d.       Decomposing and prioritizing User stories to achieve MVP
 		a.       How we broke it down
 		b.       Could be OBE
